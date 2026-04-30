@@ -1,0 +1,652 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-04-30 23:40">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="6104367147">АКПП FXA TT</category>
+      <category id="8273739233">АКПП GUR S4</category>
+      <category id="1815753192">АКПП HAH TT</category>
+      <category id="1476387618">АКПП HFY TT</category>
+      <category id="3211682217">АКПП HLB S4</category>
+      <category id="1753190319">АКПП HYH A4</category>
+      <category id="3017041785">АКПП HYL S4</category>
+      <category id="1781244665">АКПП JMS S6</category>
+      <category id="1548219276">АКПП JPP TT</category>
+      <category id="2399991856">АКПП KKS A6</category>
+      <category id="3170813483">АКПП KZK S8</category>
+      <category id="1109092091">АКПП LAM A4</category>
+      <category id="1859680376">АКПП LEJ A5</category>
+      <category id="1739918728">АКПП NDU A4</category>
+      <category id="2306369255">АКПП NSH A7</category>
+    </categories>
+    <offers>
+      <offer id="270363187385635578652089557218216240706" available="true" type="vendor.model">
+        <name>Купить АКПП FXA AUDI TT 2003 8N AUQ 09G300035GX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0eba96/</url>
+        <price>32999.00</price>
+        <oldprice>36298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>6104367147</categoryId>
+        <collectionId>6104367147</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_297.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_298.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_300.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_295.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_293.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>FXA AUDI TT 2003 8N AUQ 09G300035GX</model>
+        <description>ориг. проб. 93 136 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП FXA TT</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">83350</param>
+        <param name="Кузов">8N</param>
+        <param name="Двигатель">AUQ</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">09G300035GX</param>
+      </offer>
+      <offer id="311253264269337123702798857546578604390" available="true" type="vendor.model">
+        <name>Купить АКПП GUR AUDI S4 2003 B6 BBK 09L300035TX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0de4ce/</url>
+        <price>47999.00</price>
+        <oldprice>52798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>8273739233</categoryId>
+        <collectionId>8273739233</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_427.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_422.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_434.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_431.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_433.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>GUR AUDI S4 2003 B6 BBK 09L300035TX</model>
+        <description>ориг. проб. 156 278 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП GUR S4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">138190</param>
+        <param name="Кузов">B6</param>
+        <param name="Двигатель">BBK</param>
+        <param name="Год">2003</param>
+        <param name="Номер по производителю">09L300035TX</param>
+      </offer>
+      <offer id="159255563316839705251685146814070554832" available="true" type="vendor.model">
+        <name>Купить АКПП HAH AUDI TT 2005 8N BHE 02E300015FX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e5012/</url>
+        <price>47999.00</price>
+        <oldprice>52798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1815753192</categoryId>
+        <collectionId>1815753192</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_802.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_801.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_808.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_809.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_805.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>HAH AUDI TT 2005 8N BHE 02E300015FX</model>
+        <description>ориг. проб. 188 285 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП HAH TT</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">110354</param>
+        <param name="Кузов">8N</param>
+        <param name="Двигатель">BHE</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">02E300015FX</param>
+      </offer>
+      <offer id="171749296693692415404081989436187881945" available="true" type="vendor.model">
+        <name>Купить АКПП HFY AUDI TT 2005 8N BVR 09G300037</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e6445/</url>
+        <price>32999.00</price>
+        <oldprice>36298.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1476387618</categoryId>
+        <collectionId>1476387618</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_726.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_721.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_728.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_727.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_729.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>HFY AUDI TT 2005 8N BVR 09G300037</model>
+        <description>ориг. проб. 70 948 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП HFY TT</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">105285</param>
+        <param name="Кузов">8N</param>
+        <param name="Двигатель">BVR</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">09G300037</param>
+      </offer>
+      <offer id="103888287801788738735662727980149355415" available="true" type="vendor.model">
+        <name>Купить АКПП HLB AUDI S4 2005 B7 BBK 09L300038</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da116/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3211682217</categoryId>
+        <collectionId>3211682217</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_556.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_557.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_554.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_562.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_558.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>HLB AUDI S4 2005 B7 BBK 09L300038</model>
+        <description>ориг. проб. 89 651км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП HLB S4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">155158</param>
+        <param name="Кузов">B7</param>
+        <param name="Двигатель">BBK</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">09L300038</param>
+        <param name="Кросс-номера">09L300038 X</param>
+      </offer>
+      <offer id="326625134667565257311710756120017972355" available="true" type="vendor.model">
+        <name>Купить АКПП HYH AUDI A4 2006 B7 DTM BWE 09L300038M</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da334/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1753190319</categoryId>
+        <collectionId>1753190319</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_896.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_899.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_898.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_904.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_902.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>HYH AUDI A4 2006 B7 DTM BWE 09L300038M</model>
+        <description>ориг. проб. 111 751км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП HYH A4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">154676</param>
+        <param name="Кузов">B7 DTM</param>
+        <param name="Двигатель">BWE</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">09L300038M</param>
+      </offer>
+      <offer id="137369935312555506829472245772713539343" available="true" type="vendor.model">
+        <name>Купить АКПП HYL AUDI S4 2006 B7 Avant BBK 09L300038QX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e9d64/</url>
+        <price>37999.00</price>
+        <oldprice>41798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3017041785</categoryId>
+        <collectionId>3017041785</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_850.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_853.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_852.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_849.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_847.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>HYL AUDI S4 2006 B7 Avant BBK 09L300038QX</model>
+        <description>ориг. проб. 175 688 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП HYL S4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">90724</param>
+        <param name="Кузов">B7 Avant</param>
+        <param name="Двигатель">BBK</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">09L300038QX</param>
+        <param name="Кросс-номера">09L300040S</param>
+      </offer>
+      <offer id="159317320679062473377200960404735685715" available="true" type="vendor.model">
+        <name>Купить АКПП JMS AUDI S6 2007 C6 Avant BXA 09E300038G</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da169/</url>
+        <price>79999.00</price>
+        <oldprice>87998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1781244665</categoryId>
+        <collectionId>1781244665</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_416.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_415.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_412.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_408.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>JMS AUDI S6 2007 C6 Avant BXA 09E300038G</model>
+        <description>ориг. проб. 163 780км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП JMS S6</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">155241</param>
+        <param name="Кузов">C6 Avant</param>
+        <param name="Двигатель">BXA</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">09E300038G</param>
+      </offer>
+      <offer id="100021879115725798311164757647044440946" available="true" type="vendor.model">
+        <name>Купить АКПП JPP AUDI TT 2007 8J BWA 02E300043QX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1ecc/</url>
+        <price>47999.00</price>
+        <oldprice>52798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1548219276</categoryId>
+        <collectionId>1548219276</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_320.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_319.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_323.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_327.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_318.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>JPP AUDI TT 2007 8J BWA 02E300043QX</model>
+        <description>ориг. проб. 129 922 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП JPP TT</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">123340</param>
+        <param name="Кузов">8J</param>
+        <param name="Двигатель">BWA</param>
+        <param name="Год">2007</param>
+        <param name="Номер по производителю">02E300043QX</param>
+      </offer>
+      <offer id="287198519425749673610325009238292251461" available="true" type="vendor.model">
+        <name>Купить АКПП KKS AUDI A6 2010 C6 Avant CCEA 09L300041JX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df119/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2399991856</categoryId>
+        <collectionId>2399991856</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_386.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_397.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_394.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_395.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_392.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>KKS AUDI A6 2010 C6 Avant CCEA 09L300041JX</model>
+        <description>ориг. проб. 52 731 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП KKS A6</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">134681</param>
+        <param name="Кузов">C6 Avant</param>
+        <param name="Двигатель">CCEA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">09L300041JX</param>
+      </offer>
+      <offer id="101127062851535220949175542773304120999" available="true" type="vendor.model">
+        <name>Купить АКПП KKS AUDI A6 2010 C6 CCEA 09L300041JX</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4d2/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2399991856</categoryId>
+        <collectionId>2399991856</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_906.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_898.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_900.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_901.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_903.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>KKS AUDI A6 2010 C6 CCEA 09L300041JX</model>
+        <description>ориг. проб. 103 204км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП KKS A6</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">154578</param>
+        <param name="Кузов">C6</param>
+        <param name="Двигатель">CCEA</param>
+        <param name="Год">2010</param>
+        <param name="Номер по производителю">09L300041JX</param>
+      </offer>
+      <offer id="28901643663105900561792207863881229794" available="true" type="vendor.model">
+        <name>Купить АКПП KZK AUDI S8 2009 D3 BSM 09E300039P</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dbaae/</url>
+        <price>54999.00</price>
+        <oldprice>60498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3170813483</categoryId>
+        <collectionId>3170813483</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_506.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_500.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_505.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_502.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_507.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>KZK AUDI S8 2009 D3 BSM 09E300039P</model>
+        <description>ориг. проб. 120 806 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП KZK S8</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">148910</param>
+        <param name="Кузов">D3</param>
+        <param name="Двигатель">BSM</param>
+        <param name="Год">2009</param>
+        <param name="Номер по производителю">09E300039P</param>
+      </offer>
+      <offer id="266982757843471895753490576220714321735" available="true" type="vendor.model">
+        <name>Купить АКПП LAM AUDI A4 2008 B8 CDHB 0AW300045T</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db059/</url>
+        <price>64999.00</price>
+        <oldprice>71498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1109092091</categoryId>
+        <collectionId>1109092091</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_745.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_754.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_748.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_752.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_750.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>LAM AUDI A4 2008 B8 CDHB 0AW300045T</model>
+        <description>ориг. проб. 81 221км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП LAM A4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">151385</param>
+        <param name="Кузов">B8</param>
+        <param name="Двигатель">CDHB</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">0AW300045T</param>
+      </offer>
+      <offer id="61349496780900096321233655279563686782" available="true" type="vendor.model">
+        <name>Купить АКПП LEJ AUDI S5 2008 8T CAUA 0B6300036A</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e47db/</url>
+        <price>74999.00</price>
+        <oldprice>82498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1859680376</categoryId>
+        <collectionId>1859680376</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_144.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_136.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_141.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_140.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_138.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>LEJ AUDI S5 2008 8T CAUA 0B6300036A</model>
+        <description>ориг. проб. 168 012 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП LEJ A5</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">112859</param>
+        <param name="Кузов">8T</param>
+        <param name="Двигатель">CAUA</param>
+        <param name="Год">2008</param>
+        <param name="Номер по производителю">0B6300036A</param>
+      </offer>
+      <offer id="144443931072408015549125328900633699338" available="true" type="vendor.model">
+        <name>Купить АКПП NDU AUDI A4 2014 B8 Avant CDNB 0AW300048F</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dbbe6/</url>
+        <price>79999.00</price>
+        <oldprice>87998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>1739918728</categoryId>
+        <collectionId>1739918728</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_631.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_624.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_630.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_628.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_627.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>NDU AUDI A4 2014 B8 Avant CDNB 0AW300048F</model>
+        <description>ориг. проб. 109 217 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП NDU A4</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">148710</param>
+        <param name="Кузов">B8 Avant</param>
+        <param name="Двигатель">CDNB</param>
+        <param name="Год">2014</param>
+        <param name="Номер по производителю">0AW300048F</param>
+      </offer>
+      <offer id="192529111950803667478861911911597790739" available="true" type="vendor.model">
+        <name>Купить АКПП NSH AUDI A7 2013 4G CGWD 0B5300056H</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db848/</url>
+        <price>79999.00</price>
+        <oldprice>87998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2306369255</categoryId>
+        <collectionId>2306369255</collectionId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_414.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_413.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_419.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_416.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_418.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>VAG</vendor>
+        <model>NSH AUDI A7 2013 4G CGWD 0B5300056H</model>
+        <description>ориг. проб. 56 362 км.</description>
+        <custom_label_0>VAG</custom_label_0>
+        <custom_label_1>АКПП NSH A7</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>Контрактный</custom_label_3>
+        <param name="ID товара">149320</param>
+        <param name="Кузов">4G</param>
+        <param name="Двигатель">CGWD</param>
+        <param name="Год">2013</param>
+        <param name="Номер по производителю">0B5300056H</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="6104367147">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-fxa/</url>
+        <name>АКПП FXA TT</name>
+        <description>АКПП FXA TT</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_297.jpg</picture>
+      </collection>
+      <collection id="8273739233">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-gur/</url>
+        <name>АКПП GUR S4</name>
+        <description>АКПП GUR S4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_427.jpg</picture>
+      </collection>
+      <collection id="1815753192">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-hah/</url>
+        <name>АКПП HAH TT</name>
+        <description>АКПП HAH TT</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_802.jpg</picture>
+      </collection>
+      <collection id="1476387618">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-hfy/</url>
+        <name>АКПП HFY TT</name>
+        <description>АКПП HFY TT</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_726.jpg</picture>
+      </collection>
+      <collection id="3211682217">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-hlb/</url>
+        <name>АКПП HLB S4</name>
+        <description>АКПП HLB S4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_556.jpg</picture>
+      </collection>
+      <collection id="1753190319">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-hyh/</url>
+        <name>АКПП HYH A4</name>
+        <description>АКПП HYH A4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_896.jpg</picture>
+      </collection>
+      <collection id="3017041785">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-hyl/</url>
+        <name>АКПП HYL S4</name>
+        <description>АКПП HYL S4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_850.jpg</picture>
+      </collection>
+      <collection id="1781244665">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-jms/</url>
+        <name>АКПП JMS S6</name>
+        <description>АКПП JMS S6</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_416.jpg</picture>
+      </collection>
+      <collection id="1548219276">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-jpp/</url>
+        <name>АКПП JPP TT</name>
+        <description>АКПП JPP TT</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_320.jpg</picture>
+      </collection>
+      <collection id="2399991856">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-kks/</url>
+        <name>АКПП KKS A6</name>
+        <description>АКПП KKS A6</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_386.jpg</picture>
+      </collection>
+      <collection id="3170813483">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-kzk/</url>
+        <name>АКПП KZK S8</name>
+        <description>АКПП KZK S8</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_506.jpg</picture>
+      </collection>
+      <collection id="1109092091">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-lam/</url>
+        <name>АКПП LAM A4</name>
+        <description>АКПП LAM A4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_745.jpg</picture>
+      </collection>
+      <collection id="1859680376">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-lej/</url>
+        <name>АКПП LEJ A5</name>
+        <description>АКПП LEJ A5</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_144.jpg</picture>
+      </collection>
+      <collection id="1739918728">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-ndu/</url>
+        <name>АКПП NDU A4</name>
+        <description>АКПП NDU A4</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_631.jpg</picture>
+      </collection>
+      <collection id="2306369255">
+        <url>https://cartune-euro.ru/audi/vse-modeli/akpp-nsh/</url>
+        <name>АКПП NSH A7</name>
+        <description>АКПП NSH A7</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_414.jpg</picture>
+      </collection>
+      <collection id="col_270363187385635578652089557218216240706">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0eba96/</url>
+        <name>АКПП VAG FXA AUDI TT 2003 8N AUQ 09G300035GX</name>
+        <description>ориг. проб. 93 136 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/24/0004_24_297.jpg</picture>
+      </collection>
+      <collection id="col_311253264269337123702798857546578604390">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0de4ce/</url>
+        <name>АКПП VAG GUR AUDI S4 2003 B6 BBK 09L300035TX</name>
+        <description>ориг. проб. 156 278 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/68/0009_68_427.jpg</picture>
+      </collection>
+      <collection id="col_159255563316839705251685146814070554832">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e5012/</url>
+        <name>АКПП VAG HAH AUDI TT 2005 8N BHE 02E300015FX</name>
+        <description>ориг. проб. 188 285 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_802.jpg</picture>
+      </collection>
+      <collection id="col_171749296693692415404081989436187881945">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e6445/</url>
+        <name>АКПП VAG HFY AUDI TT 2005 8N BVR 09G300037</name>
+        <description>ориг. проб. 70 948 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/34/0006_34_726.jpg</picture>
+      </collection>
+      <collection id="col_103888287801788738735662727980149355415">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da116/</url>
+        <name>АКПП VAG HLB AUDI S4 2005 B7 BBK 09L300038</name>
+        <description>ориг. проб. 89 651км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/40/0011_40_556.jpg</picture>
+      </collection>
+      <collection id="col_326625134667565257311710756120017972355">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da334/</url>
+        <name>АКПП VAG HYH AUDI A4 2006 B7 DTM BWE 09L300038M</name>
+        <description>ориг. проб. 111 751км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_896.jpg</picture>
+      </collection>
+      <collection id="col_137369935312555506829472245772713539343">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e9d64/</url>
+        <name>АКПП VAG HYL AUDI S4 2006 B7 Avant BBK 09L300038QX</name>
+        <description>ориг. проб. 175 688 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/87/0004_87_850.jpg</picture>
+      </collection>
+      <collection id="col_159317320679062473377200960404735685715">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da169/</url>
+        <name>АКПП VAG JMS AUDI S6 2007 C6 Avant BXA 09E300038G</name>
+        <description>ориг. проб. 163 780км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/41/0011_41_416.jpg</picture>
+      </collection>
+      <collection id="col_100021879115725798311164757647044440946">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1ecc/</url>
+        <name>АКПП VAG JPP AUDI TT 2007 8J BWA 02E300043QX</name>
+        <description>ориг. проб. 129 922 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_320.jpg</picture>
+      </collection>
+      <collection id="col_287198519425749673610325009238292251461">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0df119/</url>
+        <name>АКПП VAG KKS AUDI A6 2010 C6 Avant CCEA 09L300041JX</name>
+        <description>ориг. проб. 52 731 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0009/32/0009_32_386.jpg</picture>
+      </collection>
+      <collection id="col_101127062851535220949175542773304120999">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4d2/</url>
+        <name>АКПП VAG KKS AUDI A6 2010 C6 CCEA 09L300041JX</name>
+        <description>ориг. проб. 103 204км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/34/0011_34_906.jpg</picture>
+      </collection>
+      <collection id="col_28901643663105900561792207863881229794">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dbaae/</url>
+        <name>АКПП VAG KZK AUDI S8 2009 D3 BSM 09E300039P</name>
+        <description>ориг. проб. 120 806 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/74/0010_74_506.jpg</picture>
+      </collection>
+      <collection id="col_266982757843471895753490576220714321735">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db059/</url>
+        <name>АКПП VAG LAM AUDI A4 2008 B8 CDHB 0AW300045T</name>
+        <description>ориг. проб. 81 221км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/01/0011_01_745.jpg</picture>
+      </collection>
+      <collection id="col_61349496780900096321233655279563686782">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0e47db/</url>
+        <name>АКПП VAG LEJ AUDI S5 2008 8T CAUA 0B6300036A</name>
+        <description>ориг. проб. 168 012 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0007/12/0007_12_144.jpg</picture>
+      </collection>
+      <collection id="col_144443931072408015549125328900633699338">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dbbe6/</url>
+        <name>АКПП VAG NDU AUDI A4 2014 B8 Avant CDNB 0AW300048F</name>
+        <description>ориг. проб. 109 217 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/72/0010_72_631.jpg</picture>
+      </collection>
+      <collection id="col_192529111950803667478861911911597790739">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db848/</url>
+        <name>АКПП VAG NSH AUDI A7 2013 4G CGWD 0B5300056H</name>
+        <description>ориг. проб. 56 362 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/78/0010_78_414.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
